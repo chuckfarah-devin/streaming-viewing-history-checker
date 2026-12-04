@@ -220,7 +220,7 @@ private fun WatchedResult(
                 modifier = Modifier.size(20.dp),
             )
             Text(
-                text = "Found in your imported Netflix history",
+                text = "Watched it",
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.tertiary,
             )
@@ -303,7 +303,7 @@ private fun NotWatchedContent(
                 modifier = Modifier.size(20.dp),
             )
             Text(
-                text = "Not found in your imported Netflix history",
+                text = "no viewing history found",
                 style = MaterialTheme.typography.titleMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
